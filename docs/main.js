@@ -60,6 +60,7 @@
     '<nav aria-label="주 메뉴"><ul class="menu" id="menu">' +
     '<li><a href="about.html"' + on("about") + "><b>About</b><small>회사소개</small></a></li>" +
     '<li><a href="works.html"' + on("works") + "><b>Works</b><small>포트폴리오</small></a></li>" +
+    '<li><a href="trend.html"' + on("trend") + "><b>Trend</b><small>디자인 트렌드</small></a></li>" +
     '<li><a href="index.html#service"><b>Service</b><small>서비스</small></a></li>' +
     '<li><a class="sub' + (PAGE === "soundbeam" ? " on" : "") + '" href="soundbeam.html"><b>Soundbeam <span class="edu">Edu</span></b><small>사운드빔에듀</small></a></li>' +
     '<li><a class="sub' + (PAGE === "trip" ? " on" : "") + '" href="colortrip.html"><b>Color Trip</b><small>컬러로 떠나는 인문학 여행</small></a></li>' +
@@ -70,7 +71,7 @@
     '<h2><span>Let’s talk</span><span>about color.</span></h2>' +
     '<div class="cols"><div><h4>Contact</h4><a class="mail" href="mailto:' + EMAIL + '">' + EMAIL + '</a></div>' +
     '<div><h4>Address</h4><p>경기도 화성시 동탄구<br>동탄지성로 11, 7층 714-디187호<br>(반송동)</p></div>' +
-    '<div><h4>Menu</h4><ul><li><a href="about.html">About</a></li><li><a href="works.html">Works</a></li><li><a href="index.html#service">Service</a></li><li><a href="privacy.html">개인정보 처리방침</a></li></ul></div>' +
+    '<div><h4>Menu</h4><ul><li><a href="about.html">About</a></li><li><a href="works.html">Works</a></li><li><a href="trend.html">Trend</a></li><li><a href="index.html#service">Service</a></li><li><a href="privacy.html">개인정보 처리방침</a></li></ul></div>' +
     '<div><h4>Sub Brand</h4><ul><li><a href="soundbeam.html">Soundbeam Edu</a></li><li><a href="colortrip.html">Color Trip</a></li></ul></div></div>' +
     '<div class="copy"><span>(주)감성미학발전소 · 대표 김향란 · 산업디자인전문회사 신고 제17901호</span><span>© ' + new Date().getFullYear() + " Emotional Aesthetics Development Company</span></div></div></footer>" +
     '<button class="totop" id="totop" aria-label="맨 위로">Scroll<br>up ↑</button>';
