@@ -563,3 +563,14 @@ table.t.dark td::selection,table.t.dark td *::selection{background:var(--mint);c
 .tr-home{border-bottom:0;padding-top:28px}
 .tr-txt h3{font-family:var(--disp);font-size:clamp(1.4rem,2vw,1.9rem);line-height:1.3;margin:0 0 12px;word-break:keep-all}
 @media (max-width:900px){.tr-points{grid-template-columns:1fr}}
+
+/* 블로그·인스타 연결 */
+.sns{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,32px)}
+.sns-card{display:grid;grid-template-columns:42% 1fr;gap:clamp(16px,2vw,28px);align-items:center;padding:clamp(14px,1.6vw,24px);background:var(--mint-xl);border-radius:20px;transition:background .25s}
+.sns-card:hover{background:var(--mint-l)}
+.sns-card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.sns-card h3{font-size:clamp(1.15rem,1.7vw,1.6rem);margin:8px 0 10px;line-height:1.35;overflow-wrap:anywhere}
+.sns-card p{color:var(--ink-2);margin-bottom:14px}
+.sns-go{font-weight:700;border-bottom:2px solid var(--ink)}
+@media(max-width:900px){.sns{grid-template-columns:1fr}}
+@media(max-width:520px){.sns-card{grid-template-columns:1fr}}
